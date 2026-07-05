@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FixFast | Fast Repairs For Every Home</title>
+    <meta
+      name="description"
+      content="Premium home appliance repair service by FixFast. Fast AC, washing machine, and refrigerator repairs with expert support."
+    />
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="FixFast | Fast Home Appliance Repair" />
+    <meta property="og:description" content="Premium home appliance repair service with same-day AC, washing machine, and refrigerator repairs." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://fixfast.example.com/og-image.png" />
+    <meta property="og:url" content="https://fixfast.example.com/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="preloader" id="preloader">
+      <div class="preloader-ring"></div>
+      <p>FixFast is preparing your service experience</p>
+    </div>
+
+    <!-- Emergency inline script: force-hide preloader after 1.5s even if other JS fails -->
+    <script>
+      (function(){
+        try {
+          var p = document.getElementById('preloader');
+          if (!p) return;
+          // Primary forced hide after 1500ms
+          setTimeout(function(){
+            try {
+              p.classList.add('is-hidden');
+              p.style.visibility = 'hidden';
+              p.style.pointerEvents = 'none';
+              p.style.opacity = '0';
+              p.style.display = 'none';
+              try { document.body.style.overflow = ''; } catch(e) {}
+            } catch(e) {}
+          }, 1500);
+        } catch (e) {}
+      })();
+    </script>
+
+    <noscript>
+      <style>
+        /* If JS is disabled, ensure preloader does not block content */
+        .preloader { display: none !important; visibility: hidden !important; opacity: 0 !important; pointer-events: none !important; }
+      </style>
+    </noscript>
+
+    <div class="menu-overlay" id="menuOverlay"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#home">
+        <span class="brand-text">FixFast</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="mainNav" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="mainNav" class="nav-links" role="navigation" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#booking">Book</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#showcase">Showcase</a>
+        <button class="link-btn" type="button" data-action="warranty">Warranty</button>
+        <button class="link-btn" type="button" data-action="admin">Owner Panel</button>
+      </nav>
+    </header>
+
+    <a class="whatsapp-float" href="https://wa.me/919289748694" target="_blank" rel="noopener noreferrer" aria-label="Chat with FixFast on WhatsApp">
+      <span aria-hidden="true">💬</span>
+    </a>
+
+    <a class="call-float" href="tel:9289748694" aria-label="Call FixFast now">📞</a>
+
+    <main id="home">
+      <section class="hero section">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Premium Home Appliance Repair</p>
+          <h1>FixFast – Fast Repairs For Every Home</h1>
+          <p class="hero-text">
+            Expert service for AC, washing machine, and refrigerator repairs with rapid response, transparent pricing, and a premium experience.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#booking">Book Service</a>
+            <a class="btn btn-secondary" href="tel:9289748694">Call Now</a>
+            <a class="btn btn-outline" href="https://wa.me/919289748694" target="_blank" rel="noreferrer">WhatsApp Chat</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>24/7</strong>
+              <span>Support</span>
+            </div>
+            <div>
+              <strong>Same Day</strong>
+              <span>Service</span>
+            </div>
+            <div>
+              <strong>1 Year</strong>
+              <span>Warranty</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="orb orb-one"></div>
+          <div class="orb orb-two"></div>
+          <div class="hero-card">
+            <div class="hero-card-top">
+              <span>Diagnostics</span>
+              <strong>99.4% Fix Rate</strong>
+            </div>
+            <div class="hero-card-meter">
+              <div></div>
+            </div>
+            <ul>
+              <li>AC cooling and gas issues</li>
+              <li>Washing machine motor and panel faults</li>
+              <li>Refrigerator cooling and compressor checks</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="services section" id="services">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Core Services</p>
+          <h2>Precision repair for every essential appliance</h2>
+        </div>
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon">❄️</div>
+            <h3>AC Repair</h3>
+            <p>Cooling issues, gas refill, PCB replacement, filter cleaning, and preventive maintenance.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon">🧺</div>
+            <h3>Washing Machine Repair</h3>
+            <p>Motor faults, drum issues, water inlet problems, and electronic control board repairs.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon">🧊</div>
+            <h3>Refrigerator Repair</h3>
+            <p>Compressor failures, cooling loss, thermostat faults, and leak diagnosis with fast turnaround.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="brands section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Brands We Service</p>
+          <h2>Trusted across the most popular appliance brands</h2>
+        </div>
+        <div class="brand-track">
+          <div class="brand-list">
+            <span>LG</span><span>Samsung</span><span>IFB</span><span>Whirlpool</span><span>Daikin</span><span>Voltas</span><span>Godrej</span><span>Hitachi</span>
+          </div>
+          <div class="brand-list" aria-hidden="true">
+            <span>LG</span><span>Samsung</span><span>IFB</span><span>Whirlpool</span><span>Daikin</span><span>Voltas</span><span>Godrej</span><span>Hitachi</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="booking section" id="booking">
+        <div class="booking-card reveal">
+          <div class="booking-copy">
+            <p class="eyebrow">Book Now</p>
+            <h2>Request a repair in minutes</h2>
+            <p>Share your details and we’ll open a WhatsApp chat with the right service request details already prepared.</p>
+            <ul>
+              <li>Fast response from a real technician</li>
+              <li>Service updates by WhatsApp</li>
+              <li>Transparent visit estimates</li>
+            </ul>
+          </div>
+          <form class="booking-form" id="bookingForm">
+            <label>
+              Name
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              Phone number
+              <input type="tel" id="phone" name="phone" placeholder="9876543210" required />
+            </label>
+            <label>
+              Appliance type
+              <select id="appliance" name="appliance" required>
+                <option value="">Choose</option>
+                <option>AC</option>
+                <option>Washing Machine</option>
+                <option>Refrigerator</option>
+              </select>
+            </label>
+            <label>
+              Problem description
+              <textarea id="description" name="description" rows="4" placeholder="Describe the issue" required></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Submit Request</button>
+            <p class="form-response" id="formResponse" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="brands-panel section" id="brandsPanel">
+        <div class="section-heading reveal">
+          <p class="eyebrow">All Brands We Service</p>
+          <h2>Premium appliance support across leading names</h2>
+        </div>
+        <div class="brands-grid">
+          <div class="brand-category-card reveal">
+            <h3>Air Conditioners</h3>
+            <div class="brand-chip-list">
+              <span class="brand-chip">Samsung AC</span>
+              <span class="brand-chip">LG AC</span>
+              <span class="brand-chip">Voltas AC</span>
+              <span class="brand-chip">Daikin AC</span>
+              <span class="brand-chip">Blue Star AC</span>
+            </div>
+          </div>
+          <div class="brand-category-card reveal">
+            <h3>Washing Machines</h3>
+            <div class="brand-chip-list">
+              <span class="brand-chip">Samsung Automatic Washing Machine</span>
+              <span class="brand-chip">LG Automatic Washing Machine</span>
+              <span class="brand-chip">Whirlpool Washing Machine</span>
+              <span class="brand-chip">IFB Washing Machine</span>
+            </div>
+          </div>
+          <div class="brand-category-card reveal">
+            <h3>Refrigerators</h3>
+            <div class="brand-chip-list">
+              <span class="brand-chip">Samsung Refrigerator</span>
+              <span class="brand-chip">LG Refrigerator</span>
+              <span class="brand-chip">Godrej Refrigerator</span>
+              <span class="brand-chip">Haier Refrigerator</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="reviews section" id="reviews">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Verified Customer Feedback</p>
+          <h2>Only genuine reviews from real service experiences</h2>
+        </div>
+        <div class="review-card reveal">
+          <p>
+            FixFast does not publish fake testimonials. We only feature genuine feedback from customers whose service was completed successfully.
+          </p>
+          <div class="review-pill">Real service stories • Verified visits • Owner-led quality checks</div>
+        </div>
+      </section>
+
+      <section class="showcase section" id="showcase">
+        <div class="section-heading reveal">
+          <p class="eyebrow">AC Showcase</p>
+          <h2>Visualizing precision cooling with premium motion</h2>
+        </div>
+        <div class="showcase-wrap reveal">
+          <div class="ac-scene">
+            <div class="ac-glow"></div>
+            <div class="showcase-item showcase-item-ac">
+              <div class="showcase-ac"></div>
+            </div>
+            <div class="showcase-item showcase-item-fridge">
+              <div class="showcase-fridge"></div>
+            </div>
+            <div class="showcase-item showcase-item-washer">
+              <div class="showcase-washer"></div>
+            </div>
+            <div class="ac-unit">
+              <div class="ac-top"></div>
+              <div class="ac-front">
+                <div class="ac-screen"></div>
+                <div class="ac-grid"></div>
+              </div>
+              <div class="ac-side"></div>
+              <div class="ac-airflow">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="warranty section" id="warrantySection" hidden>
+        <div class="warranty-card reveal">
+          <p class="eyebrow">Private Warranty</p>
+          <h2>Owner access only</h2>
+          <div id="warrantyPanelBody" class="warranty-panel-body"></div>
+        </div>
+      </section>
+
+      <section class="admin section" id="adminSection" hidden>
+        <div class="admin-card reveal">
+          <div class="section-heading">
+            <p class="eyebrow">Private Profile</p>
+            <h2>Owner Information</h2>
+          </div>
+          <div id="ownerPanelBody" class="owner-panel-body"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <h3>FixFast</h3>
+        <p>Owner: Ronak Singh</p>
+      </div>
+      <div>
+        <p>Call: 9289748694</p>
+        <p>Call: 9217247745</p>
+      </div>
+      <div>
+        <p>© 2026 FixFast</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <!-- Firebase (compat) - required for Firestore integration -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-auth-compat.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
